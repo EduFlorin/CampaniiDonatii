@@ -69,7 +69,7 @@ Responsabilități tehnice:
 - Integrarea și testarea aplicației
 
 ## Diagrama de clase UML
-![Diagrama UML](docs\diagrama.png)
+![Diagrama UML](docs/diagrama.png)
 
 ## Tehnologii propuse
 - C#
